@@ -55,7 +55,7 @@ settings {
 # Time and Date Format Settings
 
 Time and Date formats are defined by the Java SimpleDateFormat format. To see different ways you can
-define your dates and times, [look at its documentation](http://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html#toPattern()).
+define your dates and times, [look at its documentation](http://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html).
 
 The current defaults for each settings are as follow:
 
