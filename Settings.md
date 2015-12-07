@@ -42,12 +42,12 @@ You just put the setting name, then a colon, then the value that you want to giv
 It is important to remember and include the quotation marks around the value that you want to 
 use for a setting. 
 
-For multiple settings, just put one right after another:
+For multiple settings, just put one right after another, separating each with a comma:
 
 ```
 settings {
-   setting1: "value1"
-   setting2: "value2"
+   setting1: "value1",
+   setting2: "value2",
    setting3: "value3"
 }
 ```
