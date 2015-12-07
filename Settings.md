@@ -74,4 +74,4 @@ in any order which any characters separating them (except for a quotation mark).
 
 The basics for the time format is that you have to give the hour and the minute. am/pm is optional, but 
 required if you want a 12-hour clock. ```hh``` represents the hour, ```mm``` represents the minute, and ```a```
-represents am/pm.
+represents am/pm. You can put these in any order which any characters separating them (except for a quotation mark). 
