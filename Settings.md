@@ -62,3 +62,16 @@ The current defaults for each settings are as follow:
 ```
 date-format: "MM/dd/yyyy" // Example: 1/12/2015
 time-format: "hh:mma"     // Example: 9:45pm
+```
+
+## Date-Format
+
+The basics for the date format is that you have to give the month, day and year of the date. ```MM``` 
+represents the month, ```dd``` represents the day, and ```yyyy``` represents the year. You can put these
+in any order which any characters separating them (except for a quotation mark). 
+
+## Time-Format
+
+The basics for the time format is that you have to give the hour and the minute. am/pm is optional, but 
+required if you want a 12-hour clock. ```hh``` represents the hour, ```mm``` represents the minute, and ```a```
+represents am/pm.
